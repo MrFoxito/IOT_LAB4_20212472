@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sabores del Mundo</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="elaborado_por">Elaborado por: Miguel Angel Alvizuri / 20212472</string>
+    <string name="categories">Categories</string>
+    <string name="meals">Meals</string>
+    <string name="recipe">Recipe</string>
+    <string name="search">Buscar</string>
+    <string name="hint_ingredient">Ingrediente principal</string>
+    <string name="hint_meal_id">ID del plato</string>
+    <string name="no_connection_title">Sin conexion</string>
+    <string name="no_connection_message">No hay conexion a internet. Active WiFi o datos.</string>
+    <string name="open_settings">Configuracion</string>
+    <string name="cancel">Cancelar</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_fetch">Error al obtener datos</string>
+    <string name="empty_list">No hay resultados</string>
+    <string name="random_recipe">Receta sorpresa</string>
+    <string name="ingredients">Ingredientes</string>
+    <string name="instructions">Instrucciones</string>
+    <string name="origin">Origen</string>
+    <string name="category">Categoria</string>
+</resources>

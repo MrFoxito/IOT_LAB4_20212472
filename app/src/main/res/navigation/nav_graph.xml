@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/categoriesFragment">
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.example.iotlab4.ui.fragments.CategoriesFragment"
+        android:label="@string/categories"
+        tools:layout="@layout/fragment_categories">
+        <action
+            android:id="@+id/action_categoriesFragment_to_mealsFragment"
+            app:destination="@id/mealsFragment">
+            <argument
+                android:name="categoryName"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/mealsFragment"
+        android:name="com.example.iotlab4.ui.fragments.MealsFragment"
+        android:label="@string/meals"
+        tools:layout="@layout/fragment_meals">
+        <argument
+            android:name="categoryName"
+            app:argType="string"
+            android:defaultValue="" />
+        <action
+            android:id="@+id/action_mealsFragment_to_recipeFragment"
+            app:destination="@id/recipeFragment">
+            <argument
+                android:name="mealId"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipeFragment"
+        android:name="com.example.iotlab4.ui.fragments.RecipeFragment"
+        android:label="@string/recipe"
+        tools:layout="@layout/fragment_recipe">
+        <argument
+            android:name="mealId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+</navigation>
